@@ -20,14 +20,14 @@
     <td> <a href="https://brandconnect.naver.com/1027492858412672/affiliate/products"> [바로가기] </a> </td>
     <td> <a href="https://creator.rednote.com/new/home/"> [바로가기] </a> </td>
   </tr>
-  <tr valign="top">
+  <!-- <tr valign="top">
     <td>인포크-전시</td>
     <td>인포크-등록</td>
     <td>쿠팡</td>
     <td>11번가</td>
     <td>N스토어</td>
     <td>rednote</td>
-  </tr>
+  </tr> -->
 </table>
 
 ---
