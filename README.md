@@ -16,12 +16,12 @@
     <td><b>F.선영</b></td>
   </tr>
   <tr align="center">
-    <td><img src="./photo/건영.jpg"> </td>
-    <td><img src="./photo/나영.jpg"> </td>
-    <td><img src="./photo/도영.jpg"> </td>
-    <td><img src="./photo/미영.jpg"> </td>
-    <td><img src="./photo/보영.jpg"> </td>
-    <td><img src="./photo/선영.jpg"> </td>
+    <td><img src="./wp_model/photo/건영.jpg"> </td>
+    <td><img src="./wp_model/photo/나영.jpg"> </td>
+    <td><img src="./wp_model/photo/도영.jpg"> </td>
+    <td><img src="./wp_model/photo/미영.jpg"> </td>
+    <td><img src="./wp_model/photo/보영.jpg"> </td>
+    <td><img src="./wp_model/photo/선영.jpg"> </td>
   </tr>
   <tr valign="top">
     <td>뷰티, 향수</td>
