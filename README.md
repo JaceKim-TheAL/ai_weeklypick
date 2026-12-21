@@ -40,6 +40,7 @@
     <td width="200"><b>tiktok</b></td>
     <td width="200"><b>@thread</b></td>
     <td width="200"><b>x.com</b></td>
+    <td width="200"><b>小红书</b></td>
   </tr>
   <tr align="center">
     <td> <a href="https://www.youtube.com/@we.eklypick"> [바로가기] </a> </td>
@@ -47,6 +48,7 @@
     <td> <a href="https://www.tiktok.com/@we.eklypick"> [바로가기] </a> </td>
     <td> <a href="https://www.threads.com/"> [바로가기] </a> </td>
     <td> <a href="https://x.com/we_eklypick"> [바로가기] </a> </td>
+    <td> <a href="https://creator.rednote.com/new/home/"> [바로가기] </a> </td>
   </tr>
 </table>
 
