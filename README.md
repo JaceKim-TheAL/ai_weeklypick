@@ -5,12 +5,12 @@
 
 <table>
   <tr align="center">
-    <td><b>위클리픽</b></td>
-    <td><b>INPOCK</b></td>
-    <td><b>쿠파스</b></td>
-    <td><b>애드픽</b></td>
-    <td><b>N커넥터</b></td>
-    <td><b>샤오홍슈</b></td>
+    <td width="200"><b>위클리픽</b></td>
+    <td width="200"><b>INPOCK</b></td>
+    <td width="200"><b>쿠파스</b></td>
+    <td width="200"><b>애드픽</b></td>
+    <td width="200"><b>N커넥터</b></td>
+    <td width="200"><b>샤오홍슈</b></td>
   </tr>
   <tr align="center">
     <td> <a href="https://link.inpock.co.kr/we.eklypick"> [바로가기] </a> </td>
@@ -35,11 +35,11 @@
 
 <table>
   <tr align="center">
-    <td><b>youtube</b></td>
-    <td><b>instagram</b></td>
-    <td><b>tiktok</b></td>
-    <td><b>@thread</b></td>
-    <td><b>x.com</b></td>
+    <td width="200"><b>youtube</b></td>
+    <td width="200"><b>instagram</b></td>
+    <td width="200"><b>tiktok</b></td>
+    <td width="200"><b>@thread</b></td>
+    <td width="200"><b>x.com</b></td>
   </tr>
   <tr align="center">
     <td> <a href="https://www.youtube.com/@we.eklypick"> [바로가기] </a> </td>
